@@ -11,7 +11,7 @@ Returns all hardware categories available
 
 **Get specific category**
 
-`GET http://localhost/category/{categoryId}`
+`GET http://localhost/category/{categoryName}`
 
 Returns the category that matches the given name
 
