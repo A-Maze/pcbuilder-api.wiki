@@ -28,7 +28,6 @@ For example:
 
 **Get specific product matching category**
 
-`GET http://localhost/hardware/{categoryName}/products/{productId}`
+`GET http://localhost/hardware/{categoryName}/product/{productId}`
 
 Returns product that matches the ID and harware category
-_This still has to be implemented_
