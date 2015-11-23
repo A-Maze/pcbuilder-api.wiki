@@ -42,6 +42,6 @@ Post JSON to create a new product.
 
 **Update product**
 
-`POST http://localhost/category/{categoryName}/product/{productId}
+`POST http://localhost/category/{categoryName}/product/{productId}`
 
 Update the product that matches the id. This should later be change to include EAN and SKU.
