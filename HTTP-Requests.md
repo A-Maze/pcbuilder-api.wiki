@@ -1,7 +1,7 @@
 # HTTP Requests
 Summary of all possible HTTP Requests
 
-## Get
+## GET
 **Get all categories**
 
 `GET http://localhost/category`
@@ -28,6 +28,20 @@ For example:
 
 **Get specific product matching category**
 
-`GET http://localhost/hardware/{categoryName}/product/{productId}`
+`GET http://localhost/category/{categoryName}/product/{productId}`
 
 Returns product that matches the ID and harware category
+
+## POST
+**Create product**
+
+`POST http://localhost/category/{categoryName}/product`
+
+Post JSON to create a new product.
+
+
+**Update product**
+
+`POST http://localhost/category/{categoryName}/product/{productId}
+
+Update the product that matches the id. This should later be change to include EAN and SKU.
