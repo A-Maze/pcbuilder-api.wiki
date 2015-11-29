@@ -34,9 +34,11 @@ Returns product that matches the key and harware category. The key can either be
 
 ## POST
 **Create product**
+
 **Update product**
 
 `POST http://localhost/category/{categoryName}/product/{key}`
 
 Update the product that matches the key. The key can either be the product's ID, EAN or SKU.
+
 If not product was found a new product will be created instead.
